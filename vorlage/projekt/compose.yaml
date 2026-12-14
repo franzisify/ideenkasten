@@ -1,0 +1,11 @@
+# Alle Software außer einfachen Scripts läuft hier in Docker.
+# Konvention: Service `app` (Anwendung) und `test` (Testsuite) – werden im ersten Ticket ergänzt.
+services:
+  docs-lint:
+    image: node:22-alpine
+    working_dir: /work
+    volumes:
+      - .:/work
+    entrypoint: ["npx", "--yes", "markdownlint-cli2@0.24.2"]
+    command: ["**/*.md", "#node_modules"]
+    profiles: [werkzeug]

@@ -1,0 +1,17 @@
+# Von der Vorlage verwaltete Pfade (relativ zu vorlage/projekt/).
+# Diese werden per scripts/vorlage-sync.py in ALLE Projekte übernommen und dort überschrieben.
+# Alles andere in vorlage/projekt/ wird nur beim Anlegen kopiert und gehört danach dem Projekt.
+# Verzeichnis-Einträge (mit /) werden komplett gespiegelt: dort fehlende Dateien werden im Projekt gelöscht.
+.claude/vorlage/
+.claude/agents/dev.md
+.claude/agents/qa.md
+.claude/agents/doku.md
+.claude/skills/ticket-refinement/
+.claude/skills/ticket-ablauf/
+.claude/skills/wissen-suchen/
+scripts/_md.py
+scripts/finde.py
+scripts/abschnitt.py
+scripts/index.py
+scripts/ticket.py
+.markdownlint-cli2.jsonc
