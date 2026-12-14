@@ -7,3 +7,8 @@
   - [Gedanken](202612141646-ki-jobs-für-quereinsteiger.md#gedanken)
   - [Offene Fragen](202612141646-ki-jobs-für-quereinsteiger.md#offene-fragen)
   - [Verbindungen](202612141646-ki-jobs-für-quereinsteiger.md#verbindungen)
+- [HR-Job in Teilzeit mit Home Office](202612141657-hr-job-in-teilzeit-mit-home-office.md) _(reife: keim; tags: [karriere, hr, recruiting])_
+  - [Kern](202612141657-hr-job-in-teilzeit-mit-home-office.md#kern)
+  - [Gedanken](202612141657-hr-job-in-teilzeit-mit-home-office.md#gedanken)
+  - [Offene Fragen](202612141657-hr-job-in-teilzeit-mit-home-office.md#offene-fragen)
+  - [Verbindungen](202612141657-hr-job-in-teilzeit-mit-home-office.md#verbindungen)

@@ -29,4 +29,4 @@ muss es auch tatsächlich bezahlen – vorsichtig sein bei Versprechungen.
 - Wie viel Zeit pro Woche ist neben dem Alltag realistisch?
 
 ## Verbindungen
-<!-- Links zu anderen Zetteln: [Titel](202612141530-slug.md) – mit einem Wort, warum verwandt. -->
+- [HR-Job in Teilzeit mit Home Office](202612141657-hr-job-in-teilzeit-mit-home-office.md) – Berufsweg; Recruiting-Weiterbildung als Ausgangslage.
