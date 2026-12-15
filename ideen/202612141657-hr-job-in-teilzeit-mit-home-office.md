@@ -63,6 +63,37 @@ Gehälter sind Schätzungen von Gehaltsportalen, brutto, Vollzeit – nur grobe 
 - Personaldienstleister (z. B. Hays, Brunel) stellen viel remote ein, Zeitarbeit-Recruiting ist dagegen oft vor Ort und hektisch.
 
 
+## Stellensuche (15.12.2026) – Umkreis Bergisch Gladbach, max. 45 Min.
+**Ungeprüft:** nur aus Suchergebnissen, die Anzeigen selbst konnten nicht geöffnet werden.
+Vor der Bewerbung prüfen: Ist die Stelle noch offen? Teilzeit? Home-Office-Anteil? Quereinstieg?
+Pendelzeiten sind grobe Schätzungen.
+
+| Stelle | Arbeitgeber, Ort | Was bekannt ist | Pendeln | Passt? |
+|---|---|---|---|---|
+| Talent Sourcer / Active Sourcer | Atos Medical, Köln | Voll- oder Teilzeit, teilweise Home Office | ~30–45 Min. | gut – am besten bezahlte Rolle, Branche Medizintechnik |
+| Talent Sourcer / Active Sourcer | Coloplast, bevorzugt Köln | teilweise Home Office, Teilzeit unklar | ~30–45 Min. | gut, Teilzeit erfragen |
+| Recruiting Coordinator & HR Assistant | PS Direkt, Köln | Einstiegsrolle, Teilzeit/hybrid unklar | ~30–45 Min. | sehr gut für Quereinstieg |
+| Personalreferent/in 20 Std. | PS Direkt, Köln | Teilzeit, hybrid, verlangt aber mehrere Jahre HR-Erfahrung | ~30–45 Min. | eher später |
+| HR-Koordinator/in | CitySafes Germany, Köln | Teilzeit, hybrid, Schwerpunkt Recruiting, verlangt Bachelor | ~30–45 Min. | prüfen (Bachelor?) |
+| Referent/in Talent Acquisition | Arbeitgeber in Köln-Riehl | Voll- oder Teilzeit, unbefristet, Hybrid unklar | ~40–45 Min. | prüfen |
+| Specialist Recruiting | DeepL, Köln oder Home Office | sehr viel Home Office, Teilzeit nicht erwähnt | – | gut bezahlt, Teilzeit erfragen |
+| (Junior) HR Consultant / Recruiter | „Jugendhilfe Hand in Hand“ (Jooble) | angeblich 50.000–62.000 €, Teilzeit, Home Office, Ort unklar | ? | **Vorsicht:** Gehalt für Junior auffällig hoch, Arbeitgeber genau prüfen |
+| Personalsachbearbeiter/in 20 Std. | DRK Rhein-Sieg/Rhein-Berg | Teilzeit, Personalabrechnung und Stammdaten | Kreisgebiet | Lohnabrechnung = andere Tätigkeit als Recruiting |
+| Personalsachbearbeiter/in | Alexianer, Köln-Porz | mind. 30 Std., 1–2 Jahre HR-Erfahrung gewünscht | ~20–30 Min. | knapp |
+
+Nicht empfehlenswert: selbstständiges Recruiting „100 % erfolgsbasiert“ (Profi Talent Recruitment, ohnehin nicht mehr verfügbar),
+KarriereKomplizen (nur Vollzeit).
+
+**Suchwege, die sich lohnen:**
+- StepStone: Recruiter/in in Bergisch Gladbach, Umkreis 30 km, mit Filtern Teilzeit und Home Office
+  ([Link](https://www.stepstone.de/jobs/recruiter-in/in-bergisch-gladbach)); heyjobs Köln, Filter Quereinsteiger und Home Office
+  ([Link](https://www.heyjobs.co/de-de/jobs-in-K%C3%B6ln?openForCareerChangers=true&workingFromHome=true)).
+- Öffentlicher Dienst (tarifliches Gehalt, viel Teilzeit, oft mobiles Arbeiten): In Köln ist etwa ein Drittel der Ausschreibungen
+  teilzeitfähig, rund 60 nennen mobiles Arbeiten ([staatsjobs.com](https://www.staatsjobs.com/stadt/koeln)).
+  Direkt prüfen: Stadt Köln, Stadt Bergisch Gladbach, Rheinisch-Bergischer Kreis, Uni Köln, TH Köln, Uniklinik Köln
+  (Stellen in Personalgewinnung oder Personalmarketing).
+- Initiativbewerbung mit klarer Stundenzahl (z. B. 25 Std.) bei Arbeitgebern, die bereits Recruiting-Stellen ausschreiben.
+
 ## Offene Fragen
 - Was genau beinhaltete die Weiterbildung (Inhalte, Zertifikat, Praxisanteil)? Was davon ist das stärkste Argument?
 - Welche Vorerfahrung aus früheren Jobs passt zu HR (Kundenkontakt, Organisation, Branche)?
