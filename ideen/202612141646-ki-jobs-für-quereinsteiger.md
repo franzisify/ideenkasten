@@ -21,6 +21,31 @@ muss es auch tatsächlich bezahlen – vorsichtig sein bei Versprechungen.
 - Förderung prüfen: Bildungsgutschein (Arbeitsagentur), AZAV-Zertifizierung des Kurses, Aufstiegs-BAföG, Bildungsurlaub.
 - Eigene Ausgangslage zählt: Welche Vorerfahrung/Branche lässt sich mit KI kombinieren (oft der realistischste Einstieg)?
 
+## Recherche (Stand 15.12.2026, erste Runde)
+**Jobs & Gehälter** (Schätzungen, brutto, Vollzeit)
+- Prompt Engineer: Median ~68.000 € (48.000–130.000) laut [Profiling Institut](https://www.profiling-institut.de/berufsbilder/prompt-engineer/);
+  Einsteiger ~45.000–55.000 € ([stellenmarkt.de](https://www.stellenmarkt.de/karrieremagazin/ki-jobs-quereinsteiger)).
+  **Aber:** nur ~130 Stellen mit diesem Titel 2023–2024 (Profiling Institut), [t3n](https://t3n.de/news/?p=1684775) nennt den Beruf
+  „kaum mehr gefragt“. Sechsstellige Summen stammen meist aus den USA oder dem Hype 2023 → genau die Versprechungen, vor denen wir vorsichtig sind.
+- AI-Trainer (KI-Modelle mit Daten/Feedback trainieren): realistisch 30.000–55.000 € ([stellenmarkt.de](https://www.stellenmarkt.de/karrieremagazin/ki-jobs-quereinsteiger)).
+- KI-Manager/KI-Projektmanager: keine belastbaren Gehaltsdaten gefunden.
+- Fazit bisher: Reine „KI-Jobs“ für Quereinsteiger sind selten und unsicher. Realistischer: bestehender Beruf **plus** KI-Kenntnisse
+  (z. B. Recruiting mit KI-Tools, siehe HR-Zettel) – HR-Anzeigen fragen das teils schon ausdrücklich ab.
+
+**Weiterbildungen & Kosten**
+- Kostenlos, seriös, ohne Vorkenntnisse: [Elements of AI](https://digital-skills-jobs.europa.eu/de/inspiration/good-practices/offener-onlinekurs-elements-ai)
+  (Uni Helsinki, deutsch, 30–60 Std.), [KI-Campus](https://ki-campus.org/en) (Bildungsministerium-gefördert, viele Kurse kostenlos).
+  Gut für Grundlagen und Lebenslauf, aber kein formaler Abschluss.
+- KI-Manager (IHK): z. B. [IHK Rostock Live-Online 2.590 €](https://www.ihk.de/rostock/aus-und-weiterbildung/weiterbildung/online-trainings/ki-manager-ihk--6518978);
+  andere „KI-Manager“-Kurse 1.000–5.000 €. Der Name ist **nicht geschützt**: Umfang reicht von 64 bis 320 Unterrichtseinheiten,
+  oft nur Träger-Zertifikat statt IHK.
+- Förderung: Bildungsgutschein der Arbeitsagentur kann bis 100 % zahlen – nur bei AZAV-zugelassenem Kurs und nach Einzelfallprüfung
+  **vor** Kursbeginn ([arbeitsamt.info](https://www.arbeitsamt.info/weiterbildung-arbeitsamt/ki-weiterbildung/)).
+  „Kostet dich keinen Cent“-Werbung von Anbietern ist zu pauschal.
+- Behauptung „EU AI Act verlangt ein Zertifikat“ (Art. 4) ist irreführend: Firmen müssen für KI-Kompetenz ihres Personals sorgen,
+  ein bestimmtes Zertifikat ist nicht vorgeschrieben.
+
+
 ## Offene Fragen
 - Welche KI-Rollen stellen Quereinsteiger überhaupt ein – und was wird dort real gezahlt (Einstieg vs. nach 2–3 Jahren)?
 - Welche Weiterbildungen werden von Arbeitgebern anerkannt (Zertifikate, Hochschulkurse, Anbieter)? Was kosten sie?
