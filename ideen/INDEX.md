@@ -18,5 +18,6 @@
   - [Stellensuche (15.12.2026) – Umkreis Bergisch Gladbach, max. 45 Min.](202612141657-hr-job-in-teilzeit-mit-home-office.md#stellensuche---umkreis-bergisch-gladbach-max-45-min)
   - [Stellensuche 2 (15.12.2026) – LinkedIn, Anzeigen geöffnet](202612141657-hr-job-in-teilzeit-mit-home-office.md#stellensuche-2---linkedin-anzeigen-geöffnet)
   - [Stellensuche 3 (15.12.2026) – Teilzeit Talent Acquisition und HR-Alternativen](202612141657-hr-job-in-teilzeit-mit-home-office.md#stellensuche-3---teilzeit-talent-acquisition-und-hr-alternativen)
+  - [BEM-Stellen (15.12.2026)](202612141657-hr-job-in-teilzeit-mit-home-office.md#bem-stellen-)
   - [Offene Fragen](202612141657-hr-job-in-teilzeit-mit-home-office.md#offene-fragen)
   - [Verbindungen](202612141657-hr-job-in-teilzeit-mit-home-office.md#verbindungen)

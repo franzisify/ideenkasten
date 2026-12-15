@@ -157,6 +157,29 @@ BLP Talent Acquisition Partner (https://www.linkedin.com/jobs/view/4498478940), 
 STRABAG Personalverwaltung/HR Service Köln (https://www.linkedin.com/jobs/view/4500408729), Lebenshilfe Köln Personalsachbearbeitung (https://www.linkedin.com/jobs/view/4483581659),
 Careforce Personalsachbearbeitung (https://www.linkedin.com/jobs/view/4496327462), COLONIA Personalsachbearbeitung Köln (https://www.linkedin.com/jobs/view/4501955415).
 
+## BEM-Stellen (15.12.2026)
+Berufsfeld betriebliches Eingliederungsmanagement (BEM) und betriebliche Sozialberatung: verbindet HR mit Sozialer Arbeit
+und dem systemischen Schwerpunkt. Ein gutes Zielfeld.
+
+**DEUTZ:** Auf der DEUTZ-Karriereseite gibt es keine BEM-/Beratungsstelle (Suche nach Sozial, Psycho, Beratung, Eingliederung, BEM).
+Ein Suchergebnis nennt als Arbeitgeber „DEUTZ SICHERHEIT“ in Bonn – vermutlich eine **andere Firma** als die DEUTZ AG,
+das würde erklären, warum die Stelle bei DEUTZ fehlt. Klären: Firmenname „Deutz Sicherheit“ googeln.
+
+| Stelle | Arbeitgeber, Ort | Was bekannt ist (ungeprüft) | Link |
+|---|---|---|---|
+| BEM-Beauftragte/r | KRÜGER GROUP (Lebensmittel), Bergisch Gladbach | BEM eigenständig als zentrale Ansprechperson führen; Stunden/Home Office unbekannt; Firmensitz in Bergisch Gladbach → sehr kurzer Weg | [Anzeige](https://kruegergroup.onapply.de/details/318588.html) |
+| BEM-Beauftragte/r | AVEA GmbH & Co. KG, Leverkusen | Details unbekannt (ID 14628023 auf StepStone) | auf StepStone „AVEA BEM“ suchen |
+| Fallmanager/in betriebliches Eingliederungsmanagement | Diakonie Michaelshoven, Köln | Details unbekannt | Karriereseite Diakonie Michaelshoven |
+| Psychologe/Sozialarbeiter: psychosoziale Beratung, Krisenintervention, BEM | „DEUTZ SICHERHEIT“, Bonn/Köln | 40 Std., unbefristet, Soziale Arbeit + systemische Beratung erwünscht | über Indeed/Jooble |
+| Sozialberater/in betriebliche Sozialberatung / psychosoziale Beratung | Arbeitgeber unbekannt, Köln | Teilzeit | [StepStone-Suche](https://www.stepstone.de/jobs/mitarbeiter-in-sozialberatung/in-k%C3%B6ln) |
+| Sachbearbeitung BEM | Landschaftsverband Rheinland, Köln | bis 19,5 Std., befristet – Frist 2025 abgelaufen, aber LVR schreibt so etwas wieder aus | LVR-Karriereseite beobachten |
+
+Zu weit weg, aber als Beispiel spannend: „Sozialarbeiter – Personalreferent“ bei KIRCHHOFF Automotive, Attendorn
+([Anzeige](https://www.linkedin.com/jobs/view/4498517175)) – zeigt, dass Firmen Soziale Arbeit gezielt in der HR suchen.
+
+Suchbegriffe für die Zukunft: „BEM-Beauftragte“, „Eingliederungsmanagement“, „betriebliche Sozialberatung“,
+„Mitarbeiterberatung“, „psychosoziale Beratung Unternehmen“, „Gesundheitsmanagement“.
+
 ## Offene Fragen
 - Was genau beinhaltete die Weiterbildung (Inhalte, Zertifikat, Praxisanteil)? Was davon ist das stärkste Argument?
 - Welche Vorerfahrung aus früheren Jobs passt zu HR (Kundenkontakt, Organisation, Branche)?
