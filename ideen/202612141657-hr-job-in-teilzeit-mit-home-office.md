@@ -40,7 +40,7 @@ Gehälter sind Schätzungen von Gehaltsportalen, brutto, Vollzeit – nur grobe 
 | Personalsachbearbeitung | Median ~4.290 €/Monat (40 Std.) | ~2.700 €/Monat | [gehalt.de](https://www.gehalt.de/beruf/personalsachbearbeiter-personalsachbearbeiterin) |
 
 - Echte Teilzeit-Anzeige als Realitätscheck: Personalreferent/in 20 Std./Woche, 1.500–2.500 € brutto/Monat
-  je nach Erfahrung ([Robert Half Übersicht](https://www.roberthalf.com/de/de/jobs/germany/personalreferent-hr-generalist)).
+  je nach Erfahrung (Anzeige der ConverSEO GmbH, über die Websuche gefunden, Link morgen prüfen).
   → Einstieg als Quereinsteigerin eher am unteren Ende der Tabelle rechnen.
 - Teilzeit + Home Office im Recruiting gibt es, aber meist „teilweise Home Office“; 100 % remote ist seltener.
   Beispiele: Junior Recruiter 20 Std. mit Home Office ([workwise](https://www.workwise.io/en/jobs/hr/quereinsteiger/2)),
