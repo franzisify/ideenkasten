@@ -14,6 +14,8 @@ Ideal: Home Office, sonst hybrid mit viel Home Office und kurzem Arbeitsweg. Wel
 für Quereinsteiger neben Talent Acquisition?
 
 ## Gedanken
+- Ausgangslage: Bachelor Soziale Arbeit mit systemischem Schwerpunkt + Weiterbildung Recruiting Specialist.
+  Der Bachelor erfüllt das in vielen Anzeigen geforderte „Studium“; Beratung, Gesprächsführung und systemischer Blick passen zu Recruiting, BEM, Personalentwicklung und Jobcoaching.
 - Rahmen: 20–30 Std./Woche, remote oder hybrid mit hohem Home-Office-Anteil, kurzer Weg; Gesundheit geht vor.
 - Erste Sammlung möglicher Rollen (morgen gemeinsam prüfen, noch ungewichtet):
   - Nah am Recruiting: Active Sourcer/Researcher, Recruiting Coordinator, Recruiting-Assistenz,
@@ -122,7 +124,38 @@ Außerhalb der 45 Minuten (Düsseldorf, Ratingen, Neuss, Solingen, Velbert) bewu
 
 **Fazit:** Stellen, die gleichzeitig Teilzeit, Home Office und Quereinstieg anbieten, sind sehr selten.
 Erfolgversprechender: Einstiegsstellen (Junior/Coordinator) trotz „Vollzeit“ mit klarem Teilzeitwunsch anschreiben.
-Wichtige offene Frage: Hast du eine kaufmännische Ausbildung oder ein Studium? Viele Anzeigen setzen das zusätzlich zur Weiterbildung voraus.
+Geklärt: Bachelor Soziale Arbeit vorhanden – erfüllt die Studiums-Voraussetzung vieler Anzeigen.
+
+## Stellensuche 3 (15.12.2026) – Teilzeit Talent Acquisition und HR-Alternativen
+**Teilzeit im Recruiting/Talent Acquisition (LinkedIn, Umkreis 25 km):**
+| Stelle | Arbeitgeber, Ort | Fakten | Link |
+|---|---|---|---|
+| Recruiter in Teilzeit | MDT technologies, Engelskirchen | ausdrücklich Teilzeit; kaufmännische Ausbildung **oder entsprechendes Studium**, Recruiting-Erfahrung „idealerweise“; Personio von Vorteil; Home Office nicht erwähnt; ~30–35 Min. mit dem Auto | [Anzeige](https://www.linkedin.com/jobs/view/4490408345) |
+| Recruiter mit Cloud-Neugier, Teilzeit, 18 Monate befristet | plusserver, Köln-Porz | nicht geöffnet | [Anzeige](https://www.linkedin.com/jobs/view/4494329510) |
+| Recruiting Manager in Teilzeit (~30 Std., 18 Monate befristet) | plusserver, Köln-Porz | hybrid, aber 3+ Jahre Inhouse-Recruiting verlangt | [Anzeige](https://www.linkedin.com/jobs/view/4496924759) |
+| Experte Recruiting Teilzeit | Deutsche Post und DHL, Bonn | nicht geöffnet; „Experte“ klingt nach Erfahrung | [Anzeige](https://www.linkedin.com/jobs/view/4498541780) |
+Ergebnis: Talent Acquisition hat **nicht** auffällig mehr Teilzeit. Ausdrückliche Teilzeit-Stellen gibt es nur vereinzelt.
+
+**HR-Alternativen für Einstieg/Junior:**
+| Stelle | Arbeitgeber, Ort | Fakten | Link |
+|---|---|---|---|
+| Trainee People & Culture | Opella, Köln | Einstiegsprogramm, meist Vollzeit, nicht geöffnet | [Anzeige](https://www.linkedin.com/jobs/view/4490746262) |
+| Mitarbeiter/in Personalmanagement | ABUS Kransysteme, Gummersbach | nicht geöffnet; ~35–40 Min. Auto | [Anzeige](https://www.linkedin.com/jobs/view/4494593083) |
+| Psychologe/Sozialarbeiter: psychosoziale Beratung + BEM | DEUTZ AG, Köln-Deutz | betriebliche Sozialberatung, BEM-Gespräche, Wiedereingliederung; laut Suchergebnis 40 Std., unbefristet | über Websuche, Link prüfen |
+
+**Brücke über die Soziale Arbeit (passt sehr gut zum Bachelor, viel Teilzeit):**
+- Jobcoach / Arbeitsmarktintegration bei Bildungsträgern: z. B. Diakonie Michaelshoven, Köln-Porz – 30 Std., Projekt bis 31.12.2027
+  ([Anzeige](https://karriere.diakonie.de/stellensuche/job-angebot/sozialpaedagoge-jobcoach-fuer-ein-projekt-zur-arbeitsmarktintegration-mit-30-std-w-m-w-d-349132)); oft befristet (Projektfinanzierung).
+- Integrationsfachkraft Jobcenter Köln: zuletzt 2024 ausgeschrieben, Voll-/Teilzeit, unbefristet, TVöD 9c
+  ([Karriereseite](https://www.jobcenterkoeln.de/arbeiten-im-jobcenter-koeln/aktuelle-stellen/)) – regelmäßig prüfen.
+- Betriebliche Sozialberatung / BEM in Unternehmen: verbindet HR mit Sozialer Arbeit, selten, aber gut passend.
+
+**Gesperrte LinkedIn-Anzeigen aus Suche 2 (selbst ansehen):**
+mamgo Recruiter Köln (https://www.linkedin.com/jobs/view/4502289030), SIXT (Junior) Recruiter Hürth (https://www.linkedin.com/jobs/view/4497634706),
+agap2 Junior Recruiter Köln (https://www.linkedin.com/jobs/view/4500140854), OBI Recruiter Köln (https://www.linkedin.com/jobs/view/4498736602),
+BLP Talent Acquisition Partner (https://www.linkedin.com/jobs/view/4498478940), IronMaxx Talent Acquisition Hürth (https://www.linkedin.com/jobs/view/4497431344),
+STRABAG Personalverwaltung/HR Service Köln (https://www.linkedin.com/jobs/view/4500408729), Lebenshilfe Köln Personalsachbearbeitung (https://www.linkedin.com/jobs/view/4483581659),
+Careforce Personalsachbearbeitung (https://www.linkedin.com/jobs/view/4496327462), COLONIA Personalsachbearbeitung Köln (https://www.linkedin.com/jobs/view/4501955415).
 
 ## Offene Fragen
 - Was genau beinhaltete die Weiterbildung (Inhalte, Zertifikat, Praxisanteil)? Was davon ist das stärkste Argument?
