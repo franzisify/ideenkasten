@@ -16,5 +16,6 @@
   - [Recherche (Stand 15.12.2026, erste Runde)](202612141657-hr-job-in-teilzeit-mit-home-office.md#recherche-)
     - [Erste Einschätzung (zum Besprechen)](202612141657-hr-job-in-teilzeit-mit-home-office.md#erste-einschätzung-)
   - [Stellensuche (15.12.2026) – Umkreis Bergisch Gladbach, max. 45 Min.](202612141657-hr-job-in-teilzeit-mit-home-office.md#stellensuche---umkreis-bergisch-gladbach-max-45-min)
+  - [Stellensuche 2 (15.12.2026) – LinkedIn, Anzeigen geöffnet](202612141657-hr-job-in-teilzeit-mit-home-office.md#stellensuche-2---linkedin-anzeigen-geöffnet)
   - [Offene Fragen](202612141657-hr-job-in-teilzeit-mit-home-office.md#offene-fragen)
   - [Verbindungen](202612141657-hr-job-in-teilzeit-mit-home-office.md#verbindungen)

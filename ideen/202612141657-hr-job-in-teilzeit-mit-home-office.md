@@ -94,6 +94,36 @@ KarriereKomplizen (nur Vollzeit).
   (Stellen in Personalgewinnung oder Personalmarketing).
 - Initiativbewerbung mit klarer Stundenzahl (z. B. 25 Std.) bei Arbeitgebern, die bereits Recruiting-Stellen ausschreiben.
 
+## Stellensuche 2 (15.12.2026) – LinkedIn, Anzeigen geöffnet
+LinkedIn-Suche „Bergisch Gladbach + 25 km“, Filter Teilzeit. Der Teilzeitfilter greift kaum: Fast alle Anzeigen sind als Vollzeit ausgeschrieben.
+
+**Geprüft (Anzeige gelesen):**
+| Stelle | Arbeitgeber, Ort | Fakten aus der Anzeige | Einschätzung |
+|---|---|---|---|
+| Junior Recruiter / Inhouse-Recruiter Gesundheitswesen | Labor Dr. Wisplinghoff, Köln | Einstiegslevel, unbefristet; verlangt Studium (z. B. BWL) **oder** kaufmännische Ausbildung mit Schwerpunkt Personal + erste Recruiting-Erfahrung; ausdrücklich offen für Bewerbende, die „noch nicht in jedem Aufgabenbereich Erfahrung“ haben; als Vollzeit gelistet, Teilzeit/Home Office nicht erwähnt | **bester Kandidat** – mit Wunsch 25–30 Std. bewerben bzw. vorher anrufen |
+| Personalmitarbeiter/in Personalgewinnung | Bundeszentralamt für Steuern, Bonn | E 8 TVöD Bund = 3.486–3.843 € brutto (Vollzeit), Teilzeit ausdrücklich möglich, „weitreichende Möglichkeit des mobilen Arbeitens“; verlangt aber Verwaltungsausbildung oder 2–3 Jahre Personalerfahrung | Traumbedingungen, aber Quereinstieg schwierig; Bonn ~45–55 Min. |
+| Recruitment Consultant | g2 Recruitment, Köln | ohne Erfahrung möglich, Fixgehalt 34.000–37.000 € + unbegrenzte Provision („50–55 T€ im 1. Jahr“), Kaltakquise, „money-motivated, target-driven“, Büro in Köln, Vollzeit | **nicht passend:** Vertrieb mit Zieldruck, die Provisionszahlen sind Versprechen, kein Fixgehalt |
+| HR Coordinator (12 Monate befristet) | RIMOWA, Köln | Vollzeit, kaufmännische Ausbildung + Personalerfahrung | nein |
+| Recruiter | HERRMANN Personaldienste, Köln | 40 Std., mind. 3 Jahre Erfahrung | nein |
+| Talent Acquisition Specialist Europe | Birkenstock, Köln | Vollzeit, Reisen durch Europa | nein |
+| Personalsachbearbeitung | BwFuhrparkService, Siegburg | 40 Std., mobiles Arbeiten, Verwaltungserfahrung | nein (keine Teilzeit) |
+
+**Gefunden, aber nicht geöffnet** (LinkedIn hat nach einigen Abrufen gesperrt) – selbst ansehen:
+- Recruiter – mamgo, Köln (15.12.)
+- (Junior) Recruiter – SIXT, Hürth (02.12.)
+- Junior Recruiter – agap2, Köln (11.12.); agap2 ist ein Personaldienstleister, Zielvorgaben wahrscheinlich
+- Recruiter – OBI Group Holding, Köln (10.12.)
+- Talent Acquisition Partner – BLP, Region Köln/Bonn (07.12.)
+- Talent Acquisition Specialist – IronMaxx, Hürth (08.12.)
+- Personalsachbearbeiter/in – Lebenshilfe Köln (26.10.), Careforce, Region Köln/Bonn (30.11.)
+- Mitarbeiter/in Personalverwaltung / HR Service – STRABAG, Köln (09.12.)
+
+Außerhalb der 45 Minuten (Düsseldorf, Ratingen, Neuss, Solingen, Velbert) bewusst weggelassen.
+
+**Fazit:** Stellen, die gleichzeitig Teilzeit, Home Office und Quereinstieg anbieten, sind sehr selten.
+Erfolgversprechender: Einstiegsstellen (Junior/Coordinator) trotz „Vollzeit“ mit klarem Teilzeitwunsch anschreiben.
+Wichtige offene Frage: Hast du eine kaufmännische Ausbildung oder ein Studium? Viele Anzeigen setzen das zusätzlich zur Weiterbildung voraus.
+
 ## Offene Fragen
 - Was genau beinhaltete die Weiterbildung (Inhalte, Zertifikat, Praxisanteil)? Was davon ist das stärkste Argument?
 - Welche Vorerfahrung aus früheren Jobs passt zu HR (Kundenkontakt, Organisation, Branche)?
