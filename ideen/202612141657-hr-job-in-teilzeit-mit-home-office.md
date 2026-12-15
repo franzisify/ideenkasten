@@ -167,7 +167,7 @@ das würde erklären, warum die Stelle bei DEUTZ fehlt. Klären: Firmenname „D
 
 | Stelle | Arbeitgeber, Ort | Was bekannt ist (ungeprüft) | Link |
 |---|---|---|---|
-| BEM-Beauftragte/r | KRÜGER GROUP (Lebensmittel), Bergisch Gladbach | BEM eigenständig als zentrale Ansprechperson führen; Stunden/Home Office unbekannt; Firmensitz in Bergisch Gladbach → sehr kurzer Weg | [Anzeige](https://kruegergroup.onapply.de/details/318588.html) |
+| BEM-Beauftragte/r | KRÜGER GROUP (Lebensmittel), Bergisch Gladbach | **Geprüft 15.12.: „nicht mehr zu vergeben“.** Krüger hat aktuell keine HR-Stelle offen (8 Stellen, alle Technik/Einkauf/Ausbildung, Vollzeit). Krüger hat aber eine BEM-Funktion → Initiativbewerbung oder später wieder schauen | [Anzeige](https://kruegergroup.onapply.de/details/318588.html) |
 | BEM-Beauftragte/r | AVEA GmbH & Co. KG, Leverkusen | Details unbekannt (ID 14628023 auf StepStone) | auf StepStone „AVEA BEM“ suchen |
 | Fallmanager/in betriebliches Eingliederungsmanagement | Diakonie Michaelshoven, Köln | Details unbekannt | Karriereseite Diakonie Michaelshoven |
 | Psychologe/Sozialarbeiter: psychosoziale Beratung, Krisenintervention, BEM | „DEUTZ SICHERHEIT“, Bonn/Köln | 40 Std., unbefristet, Soziale Arbeit + systemische Beratung erwünscht | über Indeed/Jooble |
