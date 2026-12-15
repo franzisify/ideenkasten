@@ -46,6 +46,23 @@ muss es auch tatsächlich bezahlen – vorsichtig sein bei Versprechungen.
   ein bestimmtes Zertifikat ist nicht vorgeschrieben.
 
 
+### Einordnung: Werbung mit „65.000 € Vollzeit brutto“
+- Die Zahl ist nicht erfunden, aber geschönt: Sie entspricht etwa dem Median aller Prompt Engineers (~68.000 €),
+  meist mit IT-Hintergrund und Berufserfahrung – nicht dem Einstiegsgehalt (eher 45.000–55.000 €).
+- Kaum Stellen mit diesem Titel (~130 in 2023–2024); Arbeitgeber stellen für Erfahrung + KI ein, nicht für ein Kurszertifikat.
+- „KI-Manager“ ist kein geschützter Abschluss; 64 Unterrichtseinheiten machen keine Fachkraft auf diesem Niveau.
+- Bei 20–30 Std. wären selbst 65.000 € nur ~2.700–4.000 €/Monat – für Quereinsteiger unrealistisch.
+- Realistischer Weg: Recruiting-Weiterbildung + kostenlose KI-Grundlagen → HR-Gehaltsbereich, Teilzeit ~2.000–2.700 €/Monat.
+
+### Prüffragen an jeden Weiterbildungsanbieter
+1. Wie viele Absolvent:innen haben innerhalb von 6 Monaten eine Stelle gefunden – belegt, nicht geschätzt?
+2. In welchen Jobs arbeiten sie (Titel, Branche, Teilzeit/Vollzeit)?
+3. Was verdienen sie dort tatsächlich – und woher stammt die beworbene Gehaltszahl (Quelle, Jahr, Land, Einstieg oder Durchschnitt)?
+4. Welcher Abschluss ist es genau: IHK-Zertifikat oder nur Träger-Zertifikat? Wie viele Unterrichtseinheiten, wie viel Praxis?
+5. Ist der Kurs AZAV-zugelassen (Kursnummer), und hat die Arbeitsagentur die Förderung **vor** Vertragsabschluss bestätigt?
+6. Kündigung und Rücktritt: Was kostet ein Abbruch, z. B. aus gesundheitlichen Gründen?
+7. Warnsignale: Job- oder Gehaltsgarantie, Zeitdruck/Rabatt-Countdown, keine nachprüfbaren Zahlen, Vorkasse vor Förderzusage.
+
 ## Offene Fragen
 - Welche KI-Rollen stellen Quereinsteiger überhaupt ein – und was wird dort real gezahlt (Einstieg vs. nach 2–3 Jahren)?
 - Welche Weiterbildungen werden von Arbeitgebern anerkannt (Zertifikate, Hochschulkurse, Anbieter)? Was kosten sie?
